@@ -1,3 +1,5 @@
+# How to start up and shutdown a Netgear ReadyNAS from Home Assistant
+
 I thought I would write up the steps on how to shutdown a Netgear ReadyNAS as they are quite involved.  For completeness I include how to perform start up too, although that is very trivial.
 
 The solution to remotely shutting down a Netgear ReadyNAS is to use *ssh* to connect to the NAS using a trusted session encrypted using public / private key pair.  As explained on the [ssh-keygen](https://www.ssh.com/ssh/keygen) web page, the SSH protocol uses public key cryptography for authenticating hosts and users. The authentication keys, called SSH keys, are created using the [ssh-keygen](https://www.ssh.com/ssh/keygen) program.  
