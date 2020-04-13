@@ -31,15 +31,15 @@ Copy the public key somewhere accessible for the next step
 ## Step 3.
 Connect to your ReadyNas admin page.  On the *System* tab, select Settings.  Select *SSH* and *Enable SSH*, but do not enable password authentication as shown below.
 
-![System Tab](/DrJohnT/HAConfig/wiki/images/ssh-setup-01.png)
+![System Tab](./images/netgear/ssh-setup-01.png)
 
-![SSH Settings](/DrJohnT/HAConfig/wiki/images/ssh-setup-02.png)
+![SSH Settings](./images/netgear/ssh-setup-02.png)
 
 On the *Accounts* tab, click on the admin user and you should see a *Settings* drop-down.  Click Settings.  On the *ssh* tab, import the public key generated above.  Tick *Allow shell access* and untick the *RSYNC only* checkbox.
 
-![SSH Settings](/DrJohnT/HAConfig/wiki/images/ssh-setup-03.png)
+![SSH Settings](./images/netgear/ssh-setup-03.png)
 
-![SSH Settings](/DrJohnT/HAConfig/wiki/images/ssh-setup-04.png)
+![SSH Settings](./images/netgear/ssh-setup-04.png)
 
 ## Step 4.
 Back in the root bash session inside the docker container, type

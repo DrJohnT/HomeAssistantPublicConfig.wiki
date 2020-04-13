@@ -4,7 +4,7 @@
 
 This wiki provides guides, notes and rants on particular topics of interest to me.
 
-## Table of Contents
+**Table of Contents**
 * Netgear ReadyNAS
     * [How to start up and shutdown a Netgear ReadyNAS from Home Assistant](./Netgear-ReadyNAS-start-up-&-shutdown)
-* [Somfy Tahoma review - Complex setup with terrible user-interface - avoid!](./Somfy-Tohoma-Review)
+* [Somfy Tahoma review: Complex setup with terrible user-interface - avoid!](./Somfy-Tohoma-Review)
