@@ -1,4 +1,4 @@
-# Somfy Tohoma review: Complex setup with terrible user interface - avoid!
+# Complex setup with terrible user interface - avoid!
 
 *Note to readers: this was written before I had Home Assistant and posted on [Amazon in November 2019 as a review](https://www.amazon.co.uk/Somfy-Tahoma-With-UK-Instructions/dp/B073NPMV3P)*
 
