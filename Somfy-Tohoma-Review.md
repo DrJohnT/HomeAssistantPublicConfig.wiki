@@ -1,7 +1,5 @@
 # Complex setup with terrible user interface - avoid!
 
-*Note to readers: this was written before I had Home Assistant and posted on [Amazon in November 2019 as a review](https://www.amazon.co.uk/Somfy-Tahoma-With-UK-Instructions/dp/B073NPMV3P)*
-
 The Somfy Tohoma has so many faults it is hard to sum them up in a short review, so I wrote a long review just so you can see just how terrible this product is for yourselves.
 
 Setup is extremely complex and hard to do. Firstly, when registering the product, the website will not accept email addresses with a **.co.uk** extension. However, it does not give a straight forward message, it gives several erroneous and misleading messages such as *“The confirmation of your password doesn’t match”*. I tried other browsers such as Edge, Chrome, IE (yes I am an IT expert), but got the same result. I then guessed the level of incompetence of the programmers and used a *.com* email address instead. Bingo, now I could get in.
@@ -19,3 +17,5 @@ The Tohoma hub does work with Google Home and Google Assistant. Although the dev
 In summary, the Somfy Tohoma is not so much a home automation hub, more a gateway to control a selection of Somfy or [IO-Homecontrol](http://www.io-homecontrol.com/) devices (but not all of them!).
 
 Other home hubs (e.g. [SmartThings](https://www.smartthings.com/), [Wink](https://www.wink.com/)) are a fraction of the price and provide better integration and, more importantly, far better user experience.
+
+*Note to readers: this was written before I had Home Assistant and posted on [Amazon in November 2019 as a review](https://www.amazon.co.uk/Somfy-Tahoma-With-UK-Instructions/dp/B073NPMV3P)*
